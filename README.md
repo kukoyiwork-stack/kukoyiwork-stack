@@ -26,6 +26,7 @@
 
 - **[long-horizon-tasks](https://github.com/kukoyiwork-stack/long-horizon-tasks)** — authoring long-horizon coding tasks with deterministic verifiers, containerized with Docker.
 - **[rag-pipeline](https://github.com/kukoyiwork-stack/rag-pipeline)** — a FastAPI retrieval-augmented generation pipeline.
+- **[taskforge](https://github.com/kukoyiwork-stack/taskforge)** — CLI to scaffold new long-horizon coding tasks.
 
 ---
 
