@@ -24,9 +24,9 @@
 
 ### 🚀 Featured projects
 
-- **[long-horizon-tasks](https://github.com/kukoyiwork-stack/long-horizon-tasks)** — authoring long-horizon coding tasks with deterministic verifiers, containerized with Docker.
-- **[rag-pipeline](https://github.com/kukoyiwork-stack/rag-pipeline)** — a FastAPI retrieval-augmented generation pipeline.
-- **[taskforge](https://github.com/kukoyiwork-stack/taskforge)** — CLI to scaffold new long-horizon coding tasks.
+- **[long-horizon-tasks](https://github.com/kukoyiwork-stack/long-horizon-tasks)** - authoring long-horizon coding tasks with deterministic verifiers, containerized with Docker.
+- **[rag-pipeline](https://github.com/kukoyiwork-stack/rag-pipeline)** - a FastAPI retrieval-augmented generation pipeline.
+- **[taskforge](https://github.com/kukoyiwork-stack/taskforge)** - CLI to scaffold new long-horizon coding tasks.
 
 ---
 
@@ -48,7 +48,7 @@ Backend services in Java and C# for enterprise clients, focused on tests, bug tr
 
 ### 🎓 Education
 
-**B.Sc. Computer Science — UNSW** *(2010 – 2014)*
+**B.Sc. Computer Science - UNSW** *(2010 – 2014)*
 
 ---
 
